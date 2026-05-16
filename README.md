@@ -10,14 +10,16 @@ A visually stunning, moody, and cinematic authentication interface featuring a s
 ## ✨ Key Features
 
 - **Immersive Visuals:** High-contrast layered background with beautiful depth.
-- **Interactive Auth Cards:** Fully styled forms with custom icons (Font Awesome), active state inputs, and modern checkboxes.
-- **Glassmorphism Effects:** Sleek form containers with modern frosted-glass styling that blends perfectly with the background.
-- **Optimized & Lightweight:** Cleaned up code layout with all unnecessary library files removed for maximum performance.
+- **Interactive Auth Cards:** Fully styled forms with custom icons, active state inputs, and modern checkboxes.
+- **Glassmorphic UI:** Sleek form containers with modern frosted-glass styling that blends perfectly with the background.
+- **Optimized & Lightweight:** All unnecessary heavy library files were completely removed. The project now uses only core font files and minified styles for lightning-fast performance.
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Assets
 
-- **HTML5:** Semantic architecture for accessible forms.
-- **CSS3:** Advanced keyframe animations, custom properties (variables), transitions, and responsive layout structures.
+- **HTML5:** Semantic architecture for structured and accessible forms.
+- **CSS3:** Advanced keyframe animations, custom properties (variables), glassmorphism, and responsive layout structures.
+- **JavaScript (ES6+):** Form logic handling, active state management, and driving the dynamic card-switching transitions smoothly.
+- **Font Awesome 7 (Custom Sub-set):** Integrated via local `webfonts/` and a lightweight `all.min.css` for optimal asset loading.
 
 ## 📁 How to Explore
 
